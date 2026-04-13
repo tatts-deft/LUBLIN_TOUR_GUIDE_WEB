@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launch Lublin Tour Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 500px;
+        }
+        h1 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        .button:hover {
+            background: #1d4ed8;
+        }
+        .instructions {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f3f4f6;
+            border-radius: 5px;
+            text-align: left;
+        }
+        .instructions h3 {
+            margin-top: 0;
+            color: #1e40af;
+        }
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .instructions li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lublin Tour Guide</h1>
+        <p class="subtitle">Tour Guide Web Application</p>
+        
+        <a href="http://localhost:3000" class="button" target="_blank">Open Application</a>
+        
+        <div class="instructions">
+            <h3>Quick Start Instructions:</h3>
+            <ol>
+                <li>Make sure PostgreSQL is running</li>
+                <li>Start the backend server (run <code>start_backend.bat</code> or <code>python backend/app.py</code>)</li>
+                <li>Start the frontend server (run <code>start_frontend.bat</code> or <code>cd frontend && npm run dev</code>)</li>
+                <li>Click the "Open Application" button above or navigate to <a href="http://localhost:3000" target="_blank">http://localhost:3000</a></li>
+            </ol>
+            <p><strong>Note:</strong> If this is your first time, run <code>setup.bat</code> to install dependencies and initialize the database.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
